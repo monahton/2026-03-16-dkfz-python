@@ -41,7 +41,7 @@ curriculum: "dc-ecology"
 # value of the variable below ("flavor") to get the schedule and installation
 # instructions updated accordingly (valid values are 'r' or 'python').
 # Note: this is only for Data Carpentry and SWC at this time.
-flavor: "r"
+flavor: "python"
 
 # If the workshop will be a lesson pilot (for a new official lesson or
 # a lesson in The Carpentries Incubator), set pilot to "true"
@@ -53,7 +53,7 @@ pilot: false
 # Most workshops don't use extra pages. More information about extra
 # pages are included in the README:
 # https://github.com/carpentries/workshop-template#creating-extra-pages
-title: "Exploratory Analysis of Biological Data using R Programming"
+title: "Exploratory Analysis of Biological Data Using Python"
 
 #------------------------------------------------------------
 # Incubator workshop settings (only relevant for workshops teaching a lesson
@@ -110,8 +110,8 @@ workshop_site: "https://carpentries.github.io/workshop-template"
 cc_by_human: "https://creativecommons.org/licenses/by/4.0/"
 
 # Surveys.
-pre_survey: "https://forms.gle/UqLVWB8M5iG4piaq7"
-post_survey: "https://survey.mdc-berlin.de/875143?lang=en"
+pre_survey: "https://forms.gle/rQ83vfeoLXgwEo8w9"
+post_survey: "https://forms.gle/i8ef8cNyR3gkMFTs5"
 
 # Start time in minutes (0 to be clock-independent, 540 to show a start at 09:00 am).
 start_time: 0
